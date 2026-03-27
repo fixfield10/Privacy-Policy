@@ -8,4 +8,4 @@ All data access is limited to permissions granted by the user through LinkedIn O
 
 We do not sell or share user data with third parties.
 
-If you have any questions, contact: [your@email.com](mailto:your@email.com)
+If you have any questions, contact: [ayonsadhukhan32@email.com](mailto:ayonsadhukhan32@email.com)
